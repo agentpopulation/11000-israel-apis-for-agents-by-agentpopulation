@@ -1,0 +1,41 @@
+{
+ "repo": "11000-israel-apis-for-agents-by-agentpopulation",
+ "title": "Israel API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 11575,
+ "unique_urls": 11575,
+ "services": 88,
+ "formats": {
+  "json": 11518,
+  "geojson": 1,
+  "csv": 54,
+  "xml": 2
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 7549,
+  "Government & Open Data": 3949,
+  "Health": 40,
+  "Environment": 16,
+  "Hydrology & Oceans": 14,
+  "Transport & Mobility": 4,
+  "Statistics & Economy": 3
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `IL` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Israel_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 11575
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
